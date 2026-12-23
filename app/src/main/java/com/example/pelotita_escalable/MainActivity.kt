@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.pelotita_escalable.ui.theme.Pelotita_EscalableTheme
 import kotlinx.coroutines.delay
+import kotlin.time.Duration.Companion.milliseconds
 
 class MainActivity : ComponentActivity() {
 
@@ -101,8 +102,7 @@ fun JuegoPelotita() {
 
         while (true) {
 
-            delay(16)
-
+            delay (16.milliseconds)
             val tiempo = 0.016f
 
             val posicionAnteriorY = pelota.posicion.y
@@ -246,7 +246,6 @@ fun JuegoPelotita() {
         ) {
 
             // Leer el contador para actualizar el dibujo
-            val tick = frame
 
             // Fondo
             drawRect(
